@@ -47,7 +47,7 @@ pelo companheirismo,
 e a todos que, de forma direta ou indireta,
 ajudaram na conclusão desta obra.
 
-# Notas
+# Marcas
 
 MSX é marca registrada da MSX Association
 
