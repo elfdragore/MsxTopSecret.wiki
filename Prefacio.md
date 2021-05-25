@@ -1,6 +1,3 @@
-# Prefacio 
-
-
 Autor: EDISON ANTONIO PIRES DE MORAES
 
 e-mail: eapmoraes @ msxall . com
