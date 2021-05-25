@@ -1,5 +1,3 @@
-# Capítulo 1
-
 #### INTRODUÇÃO AO SISTEMA
 
 O sistema MSX foi criado em 1.983 e anunciado oficialmente no
