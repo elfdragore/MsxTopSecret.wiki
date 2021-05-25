@@ -23,28 +23,28 @@ Espero, enfim, que esta obra seja do agrado de todos os que se dispuserem a lê-
 
 Agradeço aos meus amigos
 
-__Adriano Camargo Rodrigues da Cunha__,
+__Adriano Camargo Rodrigues da Cunha__,</br>
 por fornecer prontamente informações sobre o UZIX,
 
-__Alex Mitsio Sato__,
+__Alex Mitsio Sato__,</br>
 por traduzir vários textos em japonês,
 
-__Hans Otten__,
+__Hans Otten__,</br>
 por traduzir vários textos do holandês para o inglês,
 
-__à minha esposa__, a quem chamo carinhosamente de amoi,
+__à minha esposa__, a quem chamo carinhosamente de amoi,</br>
 pela paciência, compreensão e incentivo
 
-__à minha filha Lívia__,
+__à minha filha Lívia__,</br>
 que me deu novo alento para a vida,
 
-__ao meu pai e à minha mãe__,
+__ao meu pai e à minha mãe__,</br>
 pela vida,
 
-__à minha irmã__,
+__à minha irmã__,</br>
 pelo companheirismo,
 
-e a todos que, de forma direta ou indireta,
+e a todos que, de forma direta ou indireta,</br>
 ajudaram na conclusão desta obra.
 
 ## Marcas
