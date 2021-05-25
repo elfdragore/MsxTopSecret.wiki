@@ -53,7 +53,7 @@ atualmente.
 |MSX-DOS         |Versão 1.0 |Versão 1.0, 2.0 opcional |Versão 1.0, 2.0 opcional     |Versão 1.0, 2.0 standard
 
 
-     * A RAM máxima refere-se ao máximo teórico que poderia ser conectado à CPU. De fato, no caso do MSX1, só podem ser conectados em cada slot apenas 64K de RAM e como há 16 slots ao todo, isso resulta no máximo teórico de 1 Mbyte. No caso do MSX2 em diante, até 4 Mbytes podem ser conectados em cada slot, através de uma expansão chamada Memória Mapeada, resultando num máximo teórico de 64 Mbytes. Entretanto, a maioria dos softwares que reconhecem a Mapper conseguirão usar apenas 4 Mbytes (256 páginas lógicas), embora alguns deles reconheçam a Mapper em slots diferentes.
+ * A RAM máxima refere-se ao máximo teórico que poderia ser conectado à CPU. De fato, no caso do MSX1, só podem ser conectados em cada slot apenas 64K de RAM e como há 16 slots ao todo, isso resulta no máximo teórico de 1 Mbyte. No caso do MSX2 em diante, até 4 Mbytes podem ser conectados em cada slot, através de uma expansão chamada Memória Mapeada, resultando num máximo teórico de 64 Mbytes. Entretanto, a maioria dos softwares que reconhecem a Mapper conseguirão usar apenas 4 Mbytes (256 páginas lógicas), embora alguns deles reconheçam a Mapper em slots diferentes.
 
 
 #### 1 - ARQUITETURA INTERNA
